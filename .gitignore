@@ -1,0 +1,25 @@
+# Secrets: DB credentials, auth keys and salts
+wp-config.php
+.env
+*.env
+!wp-config-sample.php
+
+# User uploads and generated files
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/cache/
+wp-content/backup*/
+wp-content/debug.log
+*.log
+
+# Database dumps
+*.sql
+*.sql.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
